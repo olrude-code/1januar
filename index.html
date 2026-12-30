@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1 ЯНВАРЯ — До ёлки!</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header><div class="brand">1 ЯНВАРЯ <span>· ПОСЛЕ ПРАЗДНИКА</span></div><div class="topnote">МИССИЯ: ДОБРАТЬСЯ ДО ЁЛКИ</div></header>
+  <section class="game-wrap">
+    <canvas id="game" width="960" height="540" aria-label="Платформенная игра"></canvas>
+    <div class="overlay" id="overlay">
+      <div class="panel">
+        <div class="eyebrow">НОВОГОДНИЙ ЭКСПРЕСС · УРОВЕНЬ 01</div>
+        <h1 id="headline">ДО ЁЛКИ!</h1>
+        <p id="message">Первое января. Голова тяжёлая, квартира далеко позади.<br>Но где-то впереди ещё горят гирлянды.</p>
+        <div class="controls"><span>ПРЫЖОК</span><kbd>ПРОБЕЛ</kbd><kbd>↑</kbd><kbd>W</kbd><span class="touchhint">или тап по экрану</span></div>
+        <button id="start">ПОБЕЖАЛИ →</button>
+      </div>
+    </div>
+  </section>
+  <footer><span>ПРОБЕЛ / ↑ / W — ПРЫЖОК</span><span id="status">ЗВУК ВЫКЛЮЧЕН ДО СТАРТА</span><button id="mute" class="mute">♫ ЗВУК: ВЫКЛ</button></footer>
+</main>
+<script src="game.js"></script>
+</body></html>
